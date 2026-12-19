@@ -1,0 +1,27 @@
+{
+  "name": "@local/image-doctor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Check whether an image has real transparency or a baked checkerboard background",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "vendor/image_doctor.py",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

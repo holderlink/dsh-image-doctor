@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Image Doctor",
+    "description": "Check whether an image has real transparency or a baked checkerboard background, and whether white clothing will merge with it.",
+    "detail": "docs/DETAIL.md"
+  }
+}

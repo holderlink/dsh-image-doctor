@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "图片体检",
+    "description": "检查图片是不是真透明：有 alpha 还是烘焙棋盘格，白衣服会不会和背景粘在一起。",
+    "detail": "docs/DETAIL.md"
+  }
+}
